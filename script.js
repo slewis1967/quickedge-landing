@@ -218,7 +218,7 @@ document.querySelectorAll('.card, .price-card').forEach((card) => {
           'Next step: 30‑min call to scope your site.',
           'Deliverable: a modern 5–7 page site you own.',
           'Fees: AU$3,500 once + AU$99/mo care (GST incl.).',
-          'CTA: call +61 7 4800 3016 or enquire by email.',
+          'CTA: enquire by email below.',
         ].join(' ')
       );
     } else if (
