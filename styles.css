@@ -1033,7 +1033,7 @@ body {
 .voice-visual .phone-card {
   position: relative;
   width: min(100%, 380px);
-  margin: -56px 0 0 auto;
+  margin: -56px auto 0;
   background: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(14px) saturate(160%);
   box-shadow: 0 24px 60px rgba(10, 46, 147, 0.2);
