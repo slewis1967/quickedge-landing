@@ -1,0 +1,161 @@
+/* Property automation landing page (/ai-automation-real-estate/) */
+.pa-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 56px 0 64px;
+  background: radial-gradient(900px 500px at 85% 10%, rgba(10, 77, 240, 0.16), transparent 70%),
+    linear-gradient(180deg, #f4f7ff 0%, var(--bg) 100%);
+}
+.pa-hero-inner {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.crumbs { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+.crumbs a { color: var(--brand); text-decoration: none; }
+.pa-hero h1 {
+  font-size: clamp(34px, 4.6vw, 54px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 10px 0 16px;
+}
+.pa-lead { font-size: 19px; color: #39404c; max-width: 600px; margin: 0 0 18px; }
+.pa-ticks { list-style: none; padding: 0; margin: 0 0 26px; display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.pa-ticks li { font-weight: 600; color: var(--brand-ink); padding-left: 24px; position: relative; }
+.pa-ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--ok); font-weight: 800; }
+.pa-hero-art { position: relative; justify-self: center; }
+.pa-hero-art img {
+  width: min(420px, 80vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 30px 70px rgba(11, 21, 51, 0.28);
+  transform: rotate(2deg);
+}
+.pa-badge {
+  position: absolute;
+  left: -18px;
+  bottom: 34px;
+  background: #fff;
+  border-radius: 999px;
+  padding: 10px 16px;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--brand-ink);
+  box-shadow: var(--shadow);
+}
+
+.pa-video {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(11, 21, 51, 0.22);
+  background: #070d22;
+  aspect-ratio: 16 / 9;
+}
+.pa-video video { width: 100%; height: 100%; display: block; }
+
+.pa-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.pa-card { display: flex; flex-direction: column; }
+.pa-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.pa-top h3 { margin: 0; font-size: 19px; }
+.pa-price { font-weight: 800; color: var(--brand); white-space: nowrap; font-size: 18px; }
+.pa-who { text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
+.pa-card p { margin: 0 0 12px; }
+.pa-proof {
+  margin-top: auto !important;
+  font-size: 14px;
+  font-weight: 700;
+  color: #087a55;
+  background: #e6f8f0;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.pa-pack {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 26px;
+  border-radius: var(--radius);
+  color: #fff;
+  background: linear-gradient(120deg, #0b1533, #0f2a7a 65%, #0a4df0);
+}
+.pa-pack h3 { margin: 0 0 4px; font-size: 21px; }
+.pa-pack p { margin: 0; color: #d6e2ff; }
+.pa-pack-price { font-size: 34px; font-weight: 800; white-space: nowrap; text-align: right; }
+.pa-pack-price span { display: block; font-size: 14px; font-weight: 600; color: #ffd38a; }
+
+.pa-table-wrap { overflow-x: auto; }
+.pa-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 720px; }
+.pa-table th, .pa-table td { padding: 12px 14px; border-bottom: 1px solid var(--line); text-align: center; }
+.pa-table thead th { font-size: 14px; color: var(--muted); }
+.pa-table tbody th { text-align: left; color: var(--ink); }
+.pa-table .us { background: #eef3ff; color: var(--brand); font-weight: 700; }
+.pa-table thead .us { background: var(--brand); color: #fff; border-radius: 10px 10px 0 0; }
+.pa-fine { font-size: 13px; color: var(--muted); margin-top: 10px; }
+
+.pa-promise { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.pa-promise div {
+  border-radius: var(--radius-sm);
+  padding: 18px 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border-left: 4px solid #19c3a6;
+}
+.pa-promise h3 { margin: 0 0 6px; font-size: 18px; }
+.pa-promise p { margin: 0; opacity: 0.85; }
+
+.pa-about { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: start; }
+.pa-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.pa-steps li { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; }
+
+.pa-faq details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  margin-bottom: 10px;
+}
+.pa-faq summary { font-weight: 700; cursor: pointer; }
+.pa-faq details p { margin: 10px 0 0; color: #39404c; }
+
+.pa-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 30px 34px;
+  border-radius: var(--radius);
+  color: #fff;
+  background: linear-gradient(120deg, #0b1533, #0f2a7a 60%, #0a4df0);
+}
+.pa-cta h2 { margin: 0 0 6px; font-size: 28px; }
+.pa-cta p { margin: 0; color: #c9d7fb; }
+.pa-cta-btn { background: #fff; color: #0b1533; font-weight: 800; white-space: nowrap; }
+
+/* Home page teaser for the property page */
+.pa-teaser {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 36px;
+  align-items: center;
+  padding: 34px;
+  border-radius: var(--radius);
+  background: linear-gradient(120deg, #0b1533, #0f2a7a 65%, #0a4df0);
+  color: #fff;
+}
+.pa-teaser h2 { margin: 6px 0 10px; font-size: clamp(26px, 3vw, 36px); line-height: 1.15; }
+.pa-teaser p { color: #d6e2ff; margin: 0 0 18px; }
+.pa-teaser img { width: 100%; max-width: 300px; height: auto; border-radius: 10px; justify-self: center; transform: rotate(2deg); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35); }
+.pa-teaser .btn-primary { background: #fff; color: #0b1533; }
+
+@media (max-width: 900px) {
+  .pa-hero-inner, .pa-about, .pa-teaser { grid-template-columns: 1fr; }
+  .pa-grid { grid-template-columns: 1fr; }
+  .pa-promise { grid-template-columns: 1fr; }
+  .pa-pack, .pa-cta { flex-direction: column; align-items: flex-start; }
+  .pa-pack-price { text-align: left; }
+  .pa-badge { left: 0; }
+}
+
+.pa-teaser .hero-eyebrow { background: rgba(255, 255, 255, 0.14); color: #fff; border-color: rgba(255, 255, 255, 0.3); }
