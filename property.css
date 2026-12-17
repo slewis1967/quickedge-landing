@@ -159,3 +159,17 @@
 }
 
 .pa-teaser .hero-eyebrow { background: rgba(255, 255, 255, 0.14); color: #fff; border-color: rgba(255, 255, 255, 0.3); }
+
+/* Guides */
+.guide { max-width: 780px; padding-top: 48px; padding-bottom: 72px; font-size: 17px; line-height: 1.65; }
+.guide h1 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.12; letter-spacing: -0.02em; margin: 10px 0; }
+.guide h2 { font-size: 25px; margin: 40px 0 10px; }
+.guide-by { color: var(--muted); font-size: 15px; }
+.guide li { margin-bottom: 8px; }
+.guide-table { min-width: 560px; }
+.guide-table th, .guide-table td { text-align: left; }
+.guide-fig { margin: 28px auto; max-width: 380px; text-align: center; }
+.guide-fig img { width: 100%; height: auto; border-radius: 10px; box-shadow: var(--shadow); }
+.guide-fig figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
+.guide-cta { margin-top: 48px; }
+.guide-cta h2 { margin: 0 0 6px; }
